@@ -15,7 +15,7 @@
   const menuToggle = document.getElementById('menuToggle');
   const mobileMenu = document.getElementById('mobileMenu');
 
-  if (menuToggle) {
+  if (menuToggle && mobileMenu) {
     menuToggle.addEventListener('click', function(){
       mobileMenu.classList.toggle('show');
     });
@@ -270,6 +270,7 @@
   });
 
   // ---- Quote form ----
+  // Note: Verify FormSubmit.co account is configured to route submissions to this email
   const QUOTE_DEST_EMAIL = "info@globalavfl.com";
 
   document.getElementById('quoteForm').addEventListener('submit', function(e) {
